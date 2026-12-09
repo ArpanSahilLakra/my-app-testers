@@ -34,3 +34,4 @@ if [ -n "${LLM_BASE_URL:-}" ]; then
   llm_host=${LLM_BASE_URL#*://}; llm_host=${llm_host%%/*}
   echo "Model $MODEL through ${llm_host##*@}"
 fi
+export CLAUDE_CODE_MAX_OUTPUT_TOKENS=4096
